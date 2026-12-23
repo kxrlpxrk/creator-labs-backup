@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator Labs Backup</title>
+<meta name="description" content="Creator Labs Backup saves encrypted copies of its owner's files to their own Google Drive.">
+<style>body{font:1rem/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1rem;color:#1c2430;background:#fff}a{color:#0b57a4}h1{line-height:1.2}h2{margin-top:2rem}footer{margin-top:3rem;border-top:1px solid #ccd3db;padding-top:1rem}</style>
+</head>
+<body>
+<main>
+<h1>Creator Labs Backup</h1>
+<p>Creator Labs Backup is a private tool that saves encrypted copies of its owner's files to the owner's own Google Drive, so they can be restored if a computer is lost or fails.</p>
+<p>It is for its owner's use only. It is not a public service, and there is nothing here to download or sign up for.</p>
+<h2>How it works</h2>
+<ul>
+<li>Files are encrypted on the owner's computer before they are uploaded.</li>
+<li>The encrypted copies are stored in the owner's own Google Drive.</li>
+<li>The owner can restore files from those copies using a password that is never uploaded by the app.</li>
+</ul>
+<p>It uses two open-source programs: <a href="https://restic.net/">restic</a>, which encrypts and organises the backups, and <a href="https://rclone.org/">rclone</a>, which connects to Google Drive.</p>
+<h2>Why it asks for Google Drive access</h2>
+<p>The app requests one permission, <code>https://www.googleapis.com/auth/drive.file</code>. It uses this to create, read, update and delete its own backup files, and to check how much storage is left. This permission does not let it open other files in the owner's Google Drive.</p>
+<p>The <a href="privacy.html">privacy policy</a> explains what data is used and how to remove access.</p>
+</main>
+<footer><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
